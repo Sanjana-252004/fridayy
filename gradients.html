@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* linear-gradient */
+        #lg{
+            height: 500px;
+            width: 500px;
+            background-image: linear-gradient(to top right,red,hotpink,blue,purple);
+
+        }
+        /* repeating-linear-gradient */
+        #rlg{
+            height: 500px;
+            width: 500px;
+            background-image: repeating-linear-gradient(black 0%,black 15%,white 15%,white 20%);
+        }
+        #rg{
+            height: 400px;
+            width: 100%;
+            background-image: radial-gradient(yellow,green,black);
+        }
+        #rrg{
+            height: 400px;
+            width: 100%;
+            background-image: repeating-radial-gradient(black 0%,black 10%,white 10%,white 25%);
+        }
+        #cg{
+            height: 500px;
+            width: 100%;
+            background-image: conic-gradient(blue,black,red,maroon,yellow);
+        }
+        #rcg{
+            height: 500px;
+            width: 100%;
+            background-image:repeating-conic-gradient(yellow 0%,yellow 10%,red 11%,red 20%);
+        }
+        #flag{
+            height: 600px;
+            width: 600px;
+            background-image:linear-gradient(orange 0%,orange 33.3%,white 33.3%,white 66.6%,green 66.6%,green 100%);
+            position: relative;
+        }
+        #chakra{
+            height: 200px;
+            width: 200px;
+            background-image: repeating-conic-gradient(blue 0%,blue 2%,white 2%,white 4%);
+            border-radius: 50%;
+            position: absolute;
+            left: 200px;
+            top: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Gradients</h1>
+    <hr>
+    <h2>Linear Gradient</h2>
+    <div id="lg"></div>
+    <hr>
+    <div id="rlg"></div>
+    <hr>
+    <div id="rg">
+
+    </div>
+    <hr>
+
+    <div id="rrg">
+
+    </div>
+    <hr>
+    <div id="cg">
+
+    </div>
+    <hr>
+    <div id="rcg">
+
+    </div>
+    <br>
+    <div id="flag">
+        <div id="chakra"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,307 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    width:100%;
+    background:#e6e6e6;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position: fixed;
+    
+}
+
+.logo{
+    font-size:28px;
+    font-weight:600;
+    color:#333;
+}
+
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    display:inline-block;
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-size:18px;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:black;
+}
+
+.active{
+    font-weight:700;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+.hero{
+    width:100%;
+    height:100vh;
+    background-image:url("https://img.freepik.com/premium-photo/set-traditional-chinese-tea-black-stone-background-tea-teapot-cup-top-view-free-space-your-text_187166-37773.jpg"); 
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.overlay{
+    text-align:center;
+    color:white;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.small{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:90px;
+    letter-spacing:8px;
+    margin-bottom:30px;
+}
+
+.btn{
+    text-decoration:none;
+    background:#9db48a;
+    color:white;
+    padding:15px 40px;
+    font-size:18px;
+    letter-spacing:4px;
+    display:inline-block;
+}
+
+.btn:hover{
+    background:#7f946e;
+}
+.new-arrivals{
+    width:100%;
+    background:#efefef;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.new-arrivals h2{
+    font-size:70px;
+    color:#333;
+    font-weight:500;
+    margin-bottom:30px;
+}
+
+.new-arrivals .desc{
+    font-size:22px;
+    color:#666;
+    max-width:900px;
+    margin:0 auto;
+    line-height:1.8;
+}
+.products{
+    width:100%;
+    background:#efefef;
+    text-align:center;
+    padding-bottom:120px;
+}
+
+.item{
+    width:30%;
+    display:inline-block;
+    margin:40px 1.5%;
+    vertical-align:top;
+}
+
+.item img{
+    width:100%;
+}
+
+.item p{
+    margin-top:20px;
+    font-size:22px;
+    color:#777;
+}
+
+.shopbtn{
+    width:100%;
+    margin-top:60px;
+}
+
+.shopbtn a{
+    text-decoration:none;
+    background:#8fa87e;
+    color:white;
+    padding:18px 50px;
+    letter-spacing:4px;
+    font-size:18px;
+    display:inline-block;
+}
+
+.shopbtn a:hover{
+    background:#6f8660;
+}
+.subscription{
+    width:100%;
+    height:100vh;
+    background:url("https://png.pngtree.com/thumb_back/fh260/background/20240401/pngtree-black-cast-iron-tea-pot-with-herbal-tea-set-up-on-image_15648894.jpg"); 
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    text-align:center;
+    color:white;
+}
+
+.sub-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:80%;
+}
+
+.subscription h2{
+    font-size:70px;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+.sub-text{
+    font-size:20px;
+    line-height:1.8;
+    max-width:900px;
+    margin:0 auto 80px auto;
+}
+
+.numbers{
+    width:100%;
+}
+
+.num-item{
+    display:inline-block;
+    width:30%;
+}
+
+.num-item h3{
+    font-size:80px;
+    font-weight:400;
+    margin-bottom:10px;
+}
+
+.num-item p{
+    font-size:24px;
+    color:#ddd;
+}
+
+.member-btn{
+    margin-top:60px;
+    display:inline-block;
+    text-decoration:none;
+    background:#8fa87e;
+    color:white;
+    padding:18px 50px;
+    letter-spacing:4px;
+}
+
+.member-btn:hover{
+    background:#6f8660;
+}
+.news{
+    width:100%;
+    background:#efefef;
+    padding:120px 8%;
+}
+
+/* Top Section */
+.news-top{
+    width:100%;
+    margin-bottom:100px;
+}
+
+.news-left{
+    width:50%;
+    display:inline-block;
+    vertical-align:top;
+}
+
+.news-left h2{
+    font-size:70px;
+    font-weight:500;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.news-left p{
+    font-size:22px;
+    color:#666;
+}
+
+.news-right{
+    width:45%;
+    display:inline-block;
+    vertical-align:top;
+    text-align:right;
+}
+
+.news-right input{
+    width:100%;
+    padding:18px;
+    font-size:18px;
+    border:none;
+    background:#ddd;
+    margin-bottom:20px;
+}
+
+.subscribe-btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:#8fa87e;
+    color:white;
+    padding:18px;
+    letter-spacing:4px;
+}
+
+.subscribe-btn:hover{
+    background:#6f8660;
+}
+
+/* Contact Section */
+.contact-info{
+    width:100%;
+    text-align:center;
+}
+
+.contact-box{
+    width:30%;
+    display:inline-block;
+    vertical-align:top;
+}
+
+.contact-box h3{
+    font-size:32px;
+    color:#8fa87e;
+    margin-bottom:20px;
+}
+
+.contact-box p{
+    font-size:20px;
+    color:#555;
+    line-height:1.8;
+}
